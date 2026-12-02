@@ -1,0 +1,18 @@
+{
+  "name": "sqlfluff",
+  "version": "1.0.0",
+  "title": "مكتبة sqlfluff للغة APL",
+  "description": "فاحص SQL. كلمات عربية للغة APL تلف حزمة sqlfluff.",
+  "entry": "sqlfluff_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "sqlfluff"
+  ],
+  "keywords": [
+    "apl",
+    "arabic",
+    "sqlfluff"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-sqlfluff"
+}
